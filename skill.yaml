@@ -1,0 +1,5 @@
+name: "wave-agent-phone"
+title: "Wave 电话分身"
+description: "给 AI 助手配真实电话号码：打电话办事、发短信、接来电分诊，花钱先确认、表明 AI 身份、记录回报。"
+category: "Productivity"
+include_in_prompt: true
